@@ -672,7 +672,7 @@ function renderChart(r){
       let html = `<div class="row"><span>Year ${row.year}</span></div>`;
       html += `<div class="row"><span>Cumulative income</span><b>${fmtMoney(row.cumIncome)}</b></div>`;
       if(i === r.rows.length-1){
-        html += `<div class="row"><span>+ buyout</span><b>${fmtMoney(r.finalBuyout)}</b></div>`;
+        html += `<div class="row"><span>+ buyout</span><b style="color:var(--teal)">${fmtMoney(r.finalBuyout)}</b></div>`;
         html += `<div class="row"><span>Total to Mark</span><b>${fmtMoney(r.totalToMark)}</b></div>`;
       }
       tooltip.innerHTML = html;
